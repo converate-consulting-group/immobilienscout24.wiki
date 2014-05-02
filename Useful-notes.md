@@ -50,7 +50,7 @@ Once you have set up everything you can start making requests to the Immobiliens
 
 ## How to Immobilienscout24
 
-The Immobilienscout24-API is very "special". Here is some useful advice to prevent you from hours of research and frustration:
+The Immobilienscout24-API is very "special". Here is some advice to prevent you from hours of research and frustration:
 
 ### JSON and XML attribute order is *relevant*
 
