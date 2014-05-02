@@ -52,7 +52,7 @@ Once you have set up everything you can start making requests to the Immobiliens
 
 The Immobilienscout24-API is very "special". Here is some useful advice to prevent you from hours of research and frustration:
 
-### JSON and XML attributes order is *relevant*
+### JSON and XML attribute order is *relevant*
 
 ```ruby
 # bad (wrong order)
