@@ -16,7 +16,7 @@ Generate an initializer in your `config/initializers` folder and setup the confi
 # config/initializers/immobilienscout24.rb
 Immobilienscout24.configure do |config|
   config.consumer_key 'your_consumer_key'
-  config.consumer_key 'your_consumer_secret'
+  config.consumer_secret 'your_consumer_secret'
 
   config.faraday_logger = [:logger, Logger.new('log/immobilienscout24.log')] # optional
   config.sandbox = true # optional
