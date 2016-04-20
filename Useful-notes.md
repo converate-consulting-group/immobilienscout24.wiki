@@ -72,7 +72,7 @@ Take a look at the [real estate min max][minmax] files for more details on the a
 [minmax]: http://developerwiki.immobilienscout24.de/images/d/da/Realestate-min-max-xml.zip
 
 
-### Consuming lists of objects
+### Consuming collections
 
 ```ruby
 # There are multiple pictures on the estate
@@ -82,5 +82,5 @@ multiple_attachments = client.attachments(estate: 'estate_with_multiple_attachme
 one_attachments = client.attachments(estate: 'estate_with_one_attachment', user: usernumber)
 ```
 
-The structure of the `multiple_attachments` response is different from the `one_attachments` response!
+The structure of the `multiple_attachments` response is different from the `one_attachments` response although the request is the same!
 
